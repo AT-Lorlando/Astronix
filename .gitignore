@@ -18,3 +18,9 @@ build
 
 # Misc
 .DS_Store
+
+# Claude Code (local only, never in Git)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.superpowers/
